@@ -1,0 +1,7379 @@
+[
+  {
+    "time": "2026-11-07 17:27:40",
+    "wins": 195,
+    "losses": 161,
+    "total_pl": 255,
+    "current_bet": 1
+  },
+  {
+    "time": "2026-11-07 21:59:54",
+    "wins": 31,
+    "losses": 27,
+    "total_pl": 136,
+    "current_bet": 3
+  },
+  {
+    "time": "2026-11-07 22:00:56",
+    "wins": 0,
+    "losses": 1,
+    "total_pl": -1,
+    "current_bet": 3
+  },
+  {
+    "time": "2026-11-07 22:50:46",
+    "wins": 18,
+    "losses": 11,
+    "total_pl": 51,
+    "current_bet": 1
+  },
+  {
+    "time": "2026-11-12 23:18:35",
+    "wins": 7,
+    "losses": 8,
+    "total_pl": 21,
+    "current_bet": 1
+  },
+  {
+    "time": "2026-11-12 23:26:34",
+    "wins": 1,
+    "losses": 1,
+    "total_pl": 2,
+    "current_bet": 1
+  },
+  {
+    "time": "2026-11-12 23:33:15",
+    "wins": 1,
+    "losses": 3,
+    "total_pl": 4,
+    "current_bet": 3
+  },
+  {
+    "time": "2026-11-12 23:35:46",
+    "wins": 1,
+    "losses": 1,
+    "total_pl": 2,
+    "current_bet": 1
+  },
+  {
+    "time": "2026-11-12 23:37:04",
+    "wins": 0,
+    "losses": 1,
+    "total_pl": -1,
+    "current_bet": 3
+  },
+  {
+    "time": "2026-11-12 23:39:37",
+    "wins": 1,
+    "losses": 0,
+    "total_pl": 1,
+    "current_bet": 1
+  },
+  {
+    "time": "2026-11-12 23:41:54",
+    "wins": 1,
+    "losses": 1,
+    "total_pl": 2,
+    "current_bet": 1
+  },
+  {
+    "time": "2026-11-12 23:45:20",
+    "wins": 1,
+    "losses": 0,
+    "total_pl": 1,
+    "current_bet": 1
+  },
+  {
+    "time": "2026-11-08 10:00:01",
+    "wins": 54,
+    "losses": 50,
+    "total_pl": 266,
+    "current_bet": 3
+  },
+  {
+    "time": "2026-11-08 13:34:02",
+    "wins": 29,
+    "losses": 28,
+    "total_pl": 195,
+    "current_bet": 1
+  },
+  {
+    "time": "2026-11-08 15:58:39",
+    "wins": 27,
+    "losses": 29,
+    "total_pl": 154,
+    "current_bet": 3
+  },
+  {
+    "time": "2026-11-08 20:04:30",
+    "wins": 20,
+    "losses": 23,
+    "total_pl": 113,
+    "current_bet": 1
+  },
+  {
+    "time": "2026-11-08 20:36:43",
+    "wins": 15,
+    "losses": 17,
+    "total_pl": 58,
+    "current_bet": 1
+  },
+  {
+    "time": "2026-11-09 02:14:26",
+    "wins": 30,
+    "losses": 38,
+    "total_pl": 1350
+  },
+  {
+    "time": "2026-11-09 11:58:04",
+    "wins": 162,
+    "losses": 152,
+    "total_pl": 2018
+  },
+  {
+    "time": "2026-11-09 13:03:12",
+    "wins": 19,
+    "losses": 10,
+    "total_pl": 31
+  },
+  {
+    "time": "2026-11-09 14:54:58",
+    "wins": 44,
+    "losses": 46,
+    "total_pl": 657
+  },
+  {
+    "time": "2026-11-09 15:35:15",
+    "wins": 16,
+    "losses": 16,
+    "total_pl": 840
+  },
+  {
+    "time": "2026-11-09 18:51:22",
+    "wins": 47,
+    "losses": 28,
+    "total_pl": 33590
+  },
+  {
+    "time": "2026-11-09 20:02:14",
+    "wins": 36,
+    "losses": 24,
+    "total_pl": 740
+  },
+  {
+    "time": "2026-11-09 22:08:17",
+    "wins": 19,
+    "losses": 9,
+    "total_pl": 400
+  },
+  {
+    "time": "2026-11-09 22:14:50",
+    "wins": 4,
+    "losses": 2,
+    "total_pl": 60
+  },
+  {
+    "time": "2026-11-09 23:14:34",
+    "wins": 31,
+    "losses": 18,
+    "total_pl": 4130
+  },
+  {
+    "time": "2026-11-09 23:15:47",
+    "wins": 1,
+    "losses": 0,
+    "total_pl": 10
+  },
+  {
+    "time": "2026-11-09 23:22:52",
+    "wins": 1,
+    "losses": 0,
+    "total_pl": 10
+  },
+  {
+    "time": "2026-11-09 23:29:07",
+    "wins": 1,
+    "losses": 4,
+    "total_pl": 410,
+    "rows": [
+      {
+        "period": "20261109100011058",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261109100011065",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261109100011071",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261109100011072",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WAIT"
+      },
+      {
+        "period": "20261109100011073",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011074",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011075",
+        "prediction": "SMALL",
+        "bet": 90,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011076",
+        "prediction": "SMALL",
+        "bet": 270,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011077",
+        "prediction": "BIG",
+        "bet": 810,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-09 23:39:26",
+    "wins": 2,
+    "losses": 2,
+    "total_pl": 60,
+    "rows": [
+      {
+        "period": "20261109100011080",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011081",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011082",
+        "prediction": "SMALL",
+        "bet": 90,
+        "status": "WIN"
+      },
+      {
+        "period": "20261109100011083",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-09 23:51:38",
+    "wins": 4,
+    "losses": 8,
+    "total_pl": 1380,
+    "rows": [
+      {
+        "period": "20261109100011093",
+        "prediction": "SMALL",
+        "bet": 270,
+        "status": "WIN"
+      },
+      {
+        "period": "20261109100011094",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261109100011095",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261109100011096",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011097",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011098",
+        "prediction": "SMALL",
+        "bet": 90,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011099",
+        "prediction": "SMALL",
+        "bet": 270,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011100",
+        "prediction": "BIG",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011101",
+        "prediction": "SMALL",
+        "bet": 2430,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-09 23:52:06",
+    "wins": 4,
+    "losses": 9,
+    "total_pl": 1370,
+    "rows": [
+      {
+        "period": "20261109100011095",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261109100011096",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011097",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011098",
+        "prediction": "SMALL",
+        "bet": 90,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011099",
+        "prediction": "SMALL",
+        "bet": 270,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011100",
+        "prediction": "BIG",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011101",
+        "prediction": "SMALL",
+        "bet": 2430,
+        "status": "WIN"
+      },
+      {
+        "period": "20261109100011102",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011103",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WAIT"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-09 23:53:08",
+    "wins": 0,
+    "losses": 0,
+    "total_pl": 0,
+    "rows": [
+      {
+        "period": "20261109100011103",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WAIT"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-10 00:18:35",
+    "wins": 5,
+    "losses": 10,
+    "total_pl": 11030,
+    "rows": [
+      {
+        "period": "20261109100011110",
+        "prediction": "SMALL",
+        "bet": 7290,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011111",
+        "prediction": "SMALL",
+        "bet": 21870,
+        "status": "WIN"
+      },
+      {
+        "period": "20261109100011112",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261109100011120",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261109100011121",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011122",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011123",
+        "prediction": "BIG",
+        "bet": 90,
+        "status": "WIN"
+      },
+      {
+        "period": "20261109100011126",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011127",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-10 09:59:42",
+    "wins": 5,
+    "losses": 5,
+    "total_pl": 460,
+    "rows": [
+      {
+        "period": "20261109100011130",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261109100011131",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011132",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011133",
+        "prediction": "BIG",
+        "bet": 90,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011134",
+        "prediction": "SMALL",
+        "bet": 270,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011135",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "WIN"
+      },
+      {
+        "period": "20261109100011136",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261109100011137",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261109100011138",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-10 12:11:28",
+    "wins": 19,
+    "losses": 32,
+    "total_pl": 5730,
+    "rows": [
+      {
+        "period": "20261110100010312",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010313",
+        "prediction": "BIG",
+        "bet": 90,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010314",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010316",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010317",
+        "prediction": "SMALL",
+        "bet": 90,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010318",
+        "prediction": "BIG",
+        "bet": 270,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010319",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010320",
+        "prediction": "SMALL",
+        "bet": 2430,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010321",
+        "prediction": "SMALL",
+        "bet": 7290,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-10 12:47:00",
+    "wins": 15,
+    "losses": 17,
+    "total_pl": 1600,
+    "rows": [
+      {
+        "period": "20261110100010425",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010426",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010427",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010428",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010429",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010430",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010431",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010432",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010433",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-10 14:59:33",
+    "wins": 16,
+    "losses": 25,
+    "total_pl": 44110,
+    "rows": [
+      {
+        "period": "20261110100010484",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010485",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010486",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010487",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010488",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010489",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010490",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010491",
+        "prediction": "BIG",
+        "bet": 90,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010492",
+        "prediction": "SMALL",
+        "bet": 270,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-10 15:56:19",
+    "wins": 12,
+    "losses": 12,
+    "total_pl": 1520,
+    "rows": [
+      {
+        "period": "20261110100010585",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010586",
+        "prediction": "BIG",
+        "bet": 90,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010587",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010588",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010589",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010590",
+        "prediction": "BIG",
+        "bet": 90,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010591",
+        "prediction": "SMALL",
+        "bet": 270,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010592",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010593",
+        "prediction": "SMALL",
+        "bet": 2430,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-10 17:53:30",
+    "wins": 14,
+    "losses": 12,
+    "total_pl": 670,
+    "rows": [
+      {
+        "period": "20261110100010645",
+        "prediction": "SMALL",
+        "bet": 270,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010646",
+        "prediction": "BIG",
+        "bet": 810,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010647",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010648",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010740",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010741",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010742",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010743",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010744",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WAIT"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-10 18:04:47",
+    "wins": 17,
+    "losses": 19,
+    "total_pl": 1110,
+    "rows": [
+      {
+        "period": "20261110100010746",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010747",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010749",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010750",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010751",
+        "prediction": "SMALL",
+        "bet": 1500,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010752",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010753",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010754",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010755",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WAIT"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-10 18:06:59",
+    "wins": 19,
+    "losses": 19,
+    "total_pl": 1150,
+    "rows": [
+      {
+        "period": "20261110100010749",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010750",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010751",
+        "prediction": "SMALL",
+        "bet": 1500,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010752",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010753",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010754",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010755",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010756",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010757",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WAIT"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-10 18:19:51",
+    "wins": 4,
+    "losses": 2,
+    "total_pl": 0,
+    "rows": [
+      {
+        "period": "20261110100010758",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010759",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010766",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010767",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010768",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010769",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010770",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WAIT"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-10 18:20:45",
+    "wins": 0,
+    "losses": 1,
+    "total_pl": -10,
+    "rows": [
+      {
+        "period": "20261110100010770",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010771",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WAIT"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-10 18:24:08",
+    "wins": 4,
+    "losses": 1,
+    "total_pl": 50,
+    "rows": [
+      {
+        "period": "20261110100010770",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010771",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010772",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010773",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010774",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010775",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WAIT"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-10 18:27:23",
+    "wins": 2,
+    "losses": 1,
+    "total_pl": 30,
+    "rows": [
+      {
+        "period": "20261110100010775",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010776",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010777",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010778",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WAIT"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-10 19:59:28",
+    "wins": 2,
+    "losses": 2,
+    "total_pl": 50,
+    "rows": [
+      {
+        "period": "20261110100010778",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010779",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010780",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010781",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-10 22:19:11",
+    "wins": 15,
+    "losses": 17,
+    "total_pl": 810,
+    "rows": [
+      {
+        "period": "20261110100010893",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010894",
+        "prediction": "BIG",
+        "bet": 810,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010895",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010896",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010897",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100010898",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010899",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010900",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100010901",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-11 09:59:10",
+    "wins": 14,
+    "losses": 18,
+    "total_pl": 700,
+    "rows": [
+      {
+        "period": "20261110100011033",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100011034",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100011035",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261110100011036",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100011037",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100011038",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100011039",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100011040",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261110100011041",
+        "prediction": "SMALL",
+        "bet": 1500,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-11 12:11:43",
+    "wins": 20,
+    "losses": 29,
+    "total_pl": 3070,
+    "rows": [
+      {
+        "period": "20261111100010311",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100010312",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010313",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010314",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100010315",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010316",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010317",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010318",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100010320",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WAIT"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-11 14:30:55",
+    "wins": 10,
+    "losses": 10,
+    "total_pl": 570,
+    "rows": [
+      {
+        "period": "20261111100010413",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100010414",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100010415",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100010416",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010417",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010418",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010419",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010420",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010421",
+        "prediction": "SMALL",
+        "bet": 1500,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-11 18:02:46",
+    "wins": 28,
+    "losses": 49,
+    "total_pl": 3850,
+    "rows": [
+      {
+        "period": "20261111100010611",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100010612",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010613",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010614",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010615",
+        "prediction": "BIG",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010616",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100010617",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010618",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010619",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-11 19:59:18",
+    "wins": 23,
+    "losses": 18,
+    "total_pl": 460,
+    "rows": [
+      {
+        "period": "20261111100010786",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010787",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100010788",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100010789",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100010790",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010791",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100010792",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010793",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010794",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-11 22:18:02",
+    "wins": 20,
+    "losses": 27,
+    "total_pl": 2360,
+    "rows": [
+      {
+        "period": "20261111100010909",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010910",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100010911",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010912",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100010913",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010914",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100010915",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010916",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100010917",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-12 09:59:07",
+    "wins": 14,
+    "losses": 13,
+    "total_pl": 290,
+    "rows": [
+      {
+        "period": "20261111100011027",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100011028",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100011029",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100011030",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100011031",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100011032",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100011033",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261111100011034",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261111100011035",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-12 12:03:57",
+    "wins": 19,
+    "losses": 13,
+    "total_pl": 310,
+    "rows": [
+      {
+        "period": "20261112100010295",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100010296",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100010297",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100010298",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100010299",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100010300",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100010301",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100010302",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100010303",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-12 14:00:58",
+    "wins": 12,
+    "losses": 15,
+    "total_pl": 1240,
+    "rows": [
+      {
+        "period": "20261112100010413",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100010414",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100010415",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100010416",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100010417",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100010418",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100010419",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100010420",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100010421",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-12 16:06:19",
+    "wins": 26,
+    "losses": 16,
+    "total_pl": 920,
+    "rows": [
+      {
+        "period": "20261112100010545",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100010546",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100010547",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100010548",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100010549",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100010550",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100010551",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100010552",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100010553",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-12 22:02:08",
+    "wins": 14,
+    "losses": 11,
+    "total_pl": 230,
+    "rows": [
+      {
+        "period": "20261112100010653",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100010654",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100010655",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100010656",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100010657",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100010658",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100010659",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100010660",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100010661",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-13 10:12:50",
+    "wins": 14,
+    "losses": 20,
+    "total_pl": 1240,
+    "rows": [
+      {
+        "period": "20261112100011018",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100011019",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100011020",
+        "prediction": "BIG",
+        "bet": 1500,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100011021",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100011022",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100011023",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261112100011024",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100011025",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261112100011026",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-13 11:00:23",
+    "wins": 19,
+    "losses": 27,
+    "total_pl": -20870,
+    "rows": [
+      {
+        "period": "20261113100010320",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100010321",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010322",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010323",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010324",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010325",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010326",
+        "prediction": "SMALL",
+        "bet": 1500,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010327",
+        "prediction": "BIG",
+        "bet": 4500,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010328",
+        "prediction": "SMALL",
+        "bet": 15000,
+        "status": "LOSS"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-13 11:59:19",
+    "wins": 12,
+    "losses": 12,
+    "total_pl": 280,
+    "rows": [
+      {
+        "period": "20261113100010346",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100010347",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010348",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010349",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100010350",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100010351",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010352",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100010353",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100010354",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-13 14:03:21",
+    "wins": 7,
+    "losses": 12,
+    "total_pl": 670,
+    "rows": [
+      {
+        "period": "20261113100010400",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010401",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010402",
+        "prediction": "BIG",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100010403",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100010404",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100010405",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010406",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010407",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010410",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-13 20:22:13",
+    "wins": 26,
+    "losses": 22,
+    "total_pl": 1370,
+    "rows": [
+      {
+        "period": "20261113100010553",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100010554",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100010555",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100010556",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010557",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010558",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010559",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100010560",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100010561",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-15 09:46:53",
+    "wins": 37,
+    "losses": 33,
+    "total_pl": 2900,
+    "rows": [
+      {
+        "period": "20261113100011028",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100011029",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100011030",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100011031",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100011032",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100011033",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100011034",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261113100011035",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261113100011036",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-16 10:36:33",
+    "wins": 21,
+    "losses": 24,
+    "total_pl": 8350,
+    "rows": [
+      {
+        "period": "20261115100010293",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261115100010294",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261115100010295",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261115100010296",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261115100010297",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261115100010298",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261115100010299",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261115100010300",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261115100010301",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-16 12:47:24",
+    "wins": 13,
+    "losses": 17,
+    "total_pl": 1010,
+    "rows": [
+      {
+        "period": "20261116100010328",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010329",
+        "prediction": "SMALL",
+        "bet": 1500,
+        "status": "WIN"
+      },
+      {
+        "period": "20261116100010330",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261116100010331",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010332",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010333",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010334",
+        "prediction": "BIG",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010335",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010336",
+        "prediction": "SMALL",
+        "bet": 1500,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-16 14:18:55",
+    "wins": 5,
+    "losses": 10,
+    "total_pl": 530,
+    "rows": [
+      {
+        "period": "20261116100010444",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010445",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010446",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261116100010447",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010448",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010450",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010451",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010452",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010453",
+        "prediction": "SMALL",
+        "bet": 1500,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-16 16:19:00",
+    "wins": 14,
+    "losses": 16,
+    "total_pl": 2140,
+    "rows": [
+      {
+        "period": "20261116100010551",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261116100010552",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010553",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261116100010554",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010555",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261116100010556",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261116100010557",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261116100010558",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010559",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-16 21:53:31",
+    "wins": 20,
+    "losses": 25,
+    "total_pl": 2810,
+    "rows": [
+      {
+        "period": "20261116100010709",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010710",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261116100010711",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010712",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010713",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010714",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010715",
+        "prediction": "BIG",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010716",
+        "prediction": "SMALL",
+        "bet": 1500,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100010717",
+        "prediction": "SMALL",
+        "bet": 4500,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-17 10:02:14",
+    "wins": 14,
+    "losses": 22,
+    "total_pl": 2250,
+    "rows": [
+      {
+        "period": "20261116100011011",
+        "prediction": "BIG",
+        "bet": 4500,
+        "status": "WIN"
+      },
+      {
+        "period": "20261116100011012",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261116100011013",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100011014",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100011015",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100011016",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261116100011017",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100011018",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261116100011019",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-17 15:15:00",
+    "wins": 13,
+    "losses": 17,
+    "total_pl": 1170,
+    "rows": [
+      {
+        "period": "20261117100010294",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261117100010295",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261117100010296",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261117100010297",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261117100010298",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261117100010299",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261117100010300",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261117100010301",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261117100010302",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-18 09:03:16",
+    "wins": 27,
+    "losses": 28,
+    "total_pl": 1070,
+    "rows": [
+      {
+        "period": "20261117100010637",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261117100010638",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261117100010639",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261117100010640",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261117100010641",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261117100010642",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261117100010643",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261117100010644",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261117100010645",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-18 09:12:36",
+    "wins": 0,
+    "losses": 8,
+    "total_pl": -22080,
+    "rows": [
+      {
+        "period": "20261118100010214",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010215",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010216",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010217",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010218",
+        "prediction": "BIG",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010219",
+        "prediction": "SMALL",
+        "bet": 1500,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010220",
+        "prediction": "SMALL",
+        "bet": 4500,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010221",
+        "prediction": "SMALL",
+        "bet": 15000,
+        "status": "LOSS"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-18 13:51:39",
+    "wins": 14,
+    "losses": 5,
+    "total_pl": 200,
+    "rows": [
+      {
+        "period": "20261118100010234",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010235",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261118100010236",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261118100010237",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261118100010238",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261118100010239",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261118100010240",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010241",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010242",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-18 17:03:07",
+    "wins": 43,
+    "losses": 44,
+    "total_pl": 10070,
+    "rows": [
+      {
+        "period": "20261118100010589",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010590",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010591",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261118100010592",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010593",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010594",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010595",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010596",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010597",
+        "prediction": "SMALL",
+        "bet": 1500,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-18 19:43:39",
+    "wins": 17,
+    "losses": 9,
+    "total_pl": 240,
+    "rows": [
+      {
+        "period": "20261118100010711",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261118100010712",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261118100010713",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261118100010714",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261118100010715",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010716",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010717",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010718",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261118100010719",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-18 21:09:56",
+    "wins": 45,
+    "losses": 39,
+    "total_pl": -20360,
+    "rows": [
+      {
+        "period": "20261118100010929",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261118100010930",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010931",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010932",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010933",
+        "prediction": "BIG",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010934",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010935",
+        "prediction": "SMALL",
+        "bet": 1500,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010936",
+        "prediction": "SMALL",
+        "bet": 4500,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010937",
+        "prediction": "BIG",
+        "bet": 15000,
+        "status": "LOSS"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-18 21:25:57",
+    "wins": 2,
+    "losses": 2,
+    "total_pl": 50,
+    "rows": [
+      {
+        "period": "20261118100010940",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261118100010941",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010942",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010943",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261118100010944",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WAIT"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-18 22:15:24",
+    "wins": 15,
+    "losses": 18,
+    "total_pl": 830,
+    "rows": [
+      {
+        "period": "20261118100010981",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261118100010982",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010983",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010984",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261118100010985",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261118100010986",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010987",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010988",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100010989",
+        "prediction": "BIG",
+        "bet": 150,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-19 09:53:27",
+    "wins": 1,
+    "losses": 1,
+    "total_pl": 20,
+    "rows": [
+      {
+        "period": "20261118100011006",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261118100011007",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-19 11:53:22",
+    "wins": 11,
+    "losses": 8,
+    "total_pl": 190,
+    "rows": [
+      {
+        "period": "20261119100010274",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010275",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010276",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010277",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010278",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010279",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010280",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010281",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010282",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-19 14:13:32",
+    "wins": 14,
+    "losses": 13,
+    "total_pl": 320,
+    "rows": [
+      {
+        "period": "20261119100010402",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010403",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010404",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010405",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010406",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010407",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010408",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010409",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010410",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-19 15:01:43",
+    "wins": 6,
+    "losses": 13,
+    "total_pl": -22000,
+    "rows": [
+      {
+        "period": "20261119100010543",
+        "prediction": "BIG",
+        "bet": 45000,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010549",
+        "prediction": "SMALL",
+        "bet": 45000,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010552",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010554",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WAIT"
+      },
+      {
+        "period": "20261119100010568",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010569",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010570",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010571",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010572",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WAIT"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-19 15:29:21",
+    "wins": 8,
+    "losses": 7,
+    "total_pl": 160,
+    "rows": [
+      {
+        "period": "20261119100010578",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010579",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010580",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010581",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010582",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010583",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010584",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010585",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010587",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-20 09:16:01",
+    "wins": 5,
+    "losses": 12,
+    "total_pl": 1160,
+    "rows": [
+      {
+        "period": "20261119100010608",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010609",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010610",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010611",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261119100010612",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010613",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010614",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010615",
+        "prediction": "BIG",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261119100010616",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-20 10:25:07",
+    "wins": 13,
+    "losses": 5,
+    "total_pl": 200,
+    "rows": [
+      {
+        "period": "20261120100010236",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010237",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010238",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010239",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010240",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010241",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010242",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261120100010243",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261120100010244",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-20 12:28:56",
+    "wins": 25,
+    "losses": 10,
+    "total_pl": 370,
+    "rows": [
+      {
+        "period": "20261120100010322",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010323",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010324",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261120100010325",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010326",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010327",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010328",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261120100010329",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261120100010330",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-20 15:02:00",
+    "wins": 11,
+    "losses": 13,
+    "total_pl": 1100,
+    "rows": [
+      {
+        "period": "20261120100010434",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261120100010435",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010436",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010437",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261120100010438",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261120100010439",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261120100010440",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261120100010441",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261120100010442",
+        "prediction": "SMALL",
+        "bet": 1500,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-20 16:12:35",
+    "wins": 7,
+    "losses": 9,
+    "total_pl": 170,
+    "rows": [
+      {
+        "period": "20261120100010580",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261120100010581",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010582",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010583",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261120100010584",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010585",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010586",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261120100010588",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261120100010589",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-21 10:51:37",
+    "wins": 14,
+    "losses": 13,
+    "total_pl": 650,
+    "rows": [
+      {
+        "period": "20261120100010661",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010662",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010663",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010664",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010665",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261120100010666",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261120100010667",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261120100010668",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261120100010669",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-21 12:37:19",
+    "wins": 6,
+    "losses": 16,
+    "total_pl": 690,
+    "rows": [
+      {
+        "period": "20261121100010335",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261121100010336",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261121100010337",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261121100010338",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261121100010339",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261121100010340",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261121100010341",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261121100010342",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261121100010344",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-21 15:01:09",
+    "wins": 19,
+    "losses": 9,
+    "total_pl": 290,
+    "rows": [
+      {
+        "period": "20261121100010447",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261121100010448",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261121100010449",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261121100010450",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261121100010451",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261121100010452",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261121100010453",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261121100010454",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261121100010455",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-21 21:00:43",
+    "wins": 7,
+    "losses": 5,
+    "total_pl": 140,
+    "rows": [
+      {
+        "period": "20261121100010575",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261121100010576",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261121100010577",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261121100010578",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261121100010579",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261121100010580",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261121100010581",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261121100010582",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261121100010583",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-22 11:56:36",
+    "wins": 11,
+    "losses": 9,
+    "total_pl": 210,
+    "rows": [
+      {
+        "period": "20261121100010942",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261121100010943",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261121100010944",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261121100010945",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261121100010946",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261121100010947",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261121100010948",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261121100010949",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261121100010950",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-22 13:11:35",
+    "wins": 12,
+    "losses": 8,
+    "total_pl": 230,
+    "rows": [
+      {
+        "period": "20261122100010398",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261122100010399",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010400",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010401",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261122100010402",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010403",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261122100010404",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261122100010405",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010406",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-22 15:29:01",
+    "wins": 20,
+    "losses": 17,
+    "total_pl": 380,
+    "rows": [
+      {
+        "period": "20261122100010490",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010491",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010492",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010493",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010494",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261122100010495",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261122100010496",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010502",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261122100010503",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-22 16:27:09",
+    "wins": 6,
+    "losses": 7,
+    "total_pl": 160,
+    "rows": [
+      {
+        "period": "20261122100010604",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010605",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261122100010606",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261122100010607",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010608",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261122100010609",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261122100010610",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010611",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010612",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-22 20:24:36",
+    "wins": 11,
+    "losses": 5,
+    "total_pl": 150,
+    "rows": [
+      {
+        "period": "20261122100010665",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010666",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261122100010667",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010668",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261122100010669",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010670",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010671",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010672",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261122100010673",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-23 12:41:10",
+    "wins": 29,
+    "losses": 35,
+    "total_pl": 9310,
+    "rows": [
+      {
+        "period": "20261123100010169",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010170",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010171",
+        "prediction": "BIG",
+        "bet": 810,
+        "status": "WIN"
+      },
+      {
+        "period": "20261123100010301",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261123100010302",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261123100010303",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261123100010304",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261123100010305",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010306",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WAIT"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-23 16:40:05",
+    "wins": 12,
+    "losses": 12,
+    "total_pl": 220,
+    "rows": [
+      {
+        "period": "20261123100010447",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261123100010448",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010449",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010450",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010451",
+        "prediction": "BIG",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261123100010452",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010453",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010454",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010455",
+        "prediction": "BIG",
+        "bet": 150,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-23 19:32:21",
+    "wins": 7,
+    "losses": 10,
+    "total_pl": 540,
+    "rows": [
+      {
+        "period": "20261123100010679",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261123100010680",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010681",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010682",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261123100010683",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010684",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261123100010685",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261123100010686",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010687",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-24 10:56:02",
+    "wins": 6,
+    "losses": 9,
+    "total_pl": 160,
+    "rows": [
+      {
+        "period": "20261123100010849",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010850",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261123100010851",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010852",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010853",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010854",
+        "prediction": "BIG",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261123100010855",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010856",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261123100010857",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-24 12:41:20",
+    "wins": 40,
+    "losses": 25,
+    "total_pl": -460,
+    "rows": [
+      {
+        "period": "20261124100010424",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261124100010425",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010426",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261124100010427",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010428",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010429",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010430",
+        "prediction": "BIG",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010431",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010432",
+        "prediction": "SMALL",
+        "bet": 1500,
+        "status": "WAIT"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-24 15:50:52",
+    "wins": 10,
+    "losses": 16,
+    "total_pl": 610,
+    "rows": [
+      {
+        "period": "20261124100010449",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010450",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010451",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261124100010452",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261124100010453",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261124100010454",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010455",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010456",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010457",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-24 20:21:28",
+    "wins": 15,
+    "losses": 9,
+    "total_pl": 250,
+    "rows": [
+      {
+        "period": "20261124100010636",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261124100010637",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261124100010638",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010639",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261124100010640",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261124100010641",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010642",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261124100010643",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261124100010644",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-25 09:34:47",
+    "wins": 42,
+    "losses": 44,
+    "total_pl": 3110,
+    "rows": [
+      {
+        "period": "20261124100010969",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010970",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010971",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261124100010972",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010973",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261124100010974",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010975",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010976",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261124100010977",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-25 14:14:17",
+    "wins": 87,
+    "losses": 90,
+    "total_pl": 12300,
+    "rows": [
+      {
+        "period": "20261125100010462",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261125100010463",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261125100010464",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261125100010465",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261125100010466",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261125100010467",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261125100010468",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261125100010469",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261125100010470",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-25 20:03:58",
+    "wins": 108,
+    "losses": 117,
+    "total_pl": 5620,
+    "rows": [
+      {
+        "period": "20261125100010741",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261125100010742",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261125100010743",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261125100010744",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261125100010745",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261125100010746",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261125100010747",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261125100010748",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261125100010749",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-26 08:14:50",
+    "wins": 51,
+    "losses": 66,
+    "total_pl": 13910,
+    "rows": [
+      {
+        "period": "20261125100010983",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261125100010984",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261125100010985",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261125100010986",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261125100010987",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261125100010988",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261125100010989",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261125100010990",
+        "prediction": "SMALL",
+        "bet": 1500,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261125100010991",
+        "prediction": "BIG",
+        "bet": 4500,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-26 14:42:07",
+    "wins": 68,
+    "losses": 67,
+    "total_pl": 27500,
+    "rows": [
+      {
+        "period": "20261126100010295",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261126100010296",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261126100010297",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261126100010298",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261126100010299",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261126100010300",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261126100010301",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261126100010302",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261126100010303",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-26 19:02:24",
+    "wins": 7,
+    "losses": 12,
+    "total_pl": 680,
+    "rows": [
+      {
+        "period": "20261126100010563",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261126100010564",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261126100010565",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261126100010566",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261126100010567",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261126100010568",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261126100010569",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261126100010570",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261126100010571",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-27 10:01:19",
+    "wins": 55,
+    "losses": 56,
+    "total_pl": 3020,
+    "rows": [
+      {
+        "period": "20261126100010916",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261126100010917",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261126100010922",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261126100010923",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261126100010924",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261126100010925",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261126100010926",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261126100010927",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261126100010928",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-27 13:57:24",
+    "wins": 10,
+    "losses": 12,
+    "total_pl": 220,
+    "rows": [
+      {
+        "period": "20261127100010285",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261127100010286",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261127100010287",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261127100010288",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261127100010289",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261127100010290",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261127100010291",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261127100010292",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261127100010293",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-27 16:13:59",
+    "wins": 20,
+    "losses": 13,
+    "total_pl": 330,
+    "rows": [
+      {
+        "period": "20261127100010532",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261127100010533",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261127100010534",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261127100010535",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261127100010536",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261127100010537",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261127100010538",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261127100010539",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261127100010540",
+        "prediction": "BIG",
+        "bet": 150,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-27 21:05:06",
+    "wins": 19,
+    "losses": 20,
+    "total_pl": 1380,
+    "rows": [
+      {
+        "period": "20261127100010675",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261127100010676",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261127100010677",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261127100010678",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261127100010679",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261127100010680",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261127100010681",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261127100010682",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261127100010683",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-28 09:44:09",
+    "wins": 36,
+    "losses": 34,
+    "total_pl": 1230,
+    "rows": [
+      {
+        "period": "20261127100010997",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261127100010998",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261127100010999",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261127100011000",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261127100011001",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261127100011002",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261127100011003",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261127100011004",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261127100011005",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-28 13:19:25",
+    "wins": 55,
+    "losses": 34,
+    "total_pl": 1900,
+    "rows": [
+      {
+        "period": "20261128100010336",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261128100010337",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261128100010338",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010339",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010340",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010341",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261128100010342",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010343",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010344",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-28 14:55:14",
+    "wins": 25,
+    "losses": 17,
+    "total_pl": 440,
+    "rows": [
+      {
+        "period": "20261128100010503",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261128100010504",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010505",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010506",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261128100010507",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010508",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010509",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010510",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010511",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-28 18:42:45",
+    "wins": 20,
+    "losses": 19,
+    "total_pl": 390,
+    "rows": [
+      {
+        "period": "20261128100010596",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010597",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010598",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010599",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010600",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261128100010601",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010602",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261128100010603",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261128100010604",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-29 09:53:41",
+    "wins": 11,
+    "losses": 11,
+    "total_pl": 240,
+    "rows": [
+      {
+        "period": "20261128100010807",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010808",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010809",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261128100010810",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261128100010811",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261128100010812",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WAIT"
+      },
+      {
+        "period": "20261128100010827",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261128100010828",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261128100010829",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-29 12:57:25",
+    "wins": 16,
+    "losses": 12,
+    "total_pl": 290,
+    "rows": [
+      {
+        "period": "20261129100010283",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261129100010284",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261129100010285",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261129100010286",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261129100010287",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261129100010288",
+        "prediction": "BIG",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261129100010289",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261129100010290",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261129100010291",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-29 19:06:10",
+    "wins": 20,
+    "losses": 19,
+    "total_pl": 870,
+    "rows": [
+      {
+        "period": "20261129100010484",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261129100010485",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261129100010486",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261129100010487",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261129100010488",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261129100010489",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261129100010490",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261129100010491",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261129100010492",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-30 10:19:27",
+    "wins": 69,
+    "losses": 61,
+    "total_pl": 2500,
+    "rows": [
+      {
+        "period": "20261129100011041",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261129100011042",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261129100011043",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261129100011044",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261129100011045",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261129100011046",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261129100011047",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261129100011048",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261129100011049",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-30 18:12:20",
+    "wins": 41,
+    "losses": 44,
+    "total_pl": 3600,
+    "rows": [
+      {
+        "period": "20261130100010366",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261130100010367",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261130100010368",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261130100010369",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261130100010370",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261130100010371",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261130100010372",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261130100010373",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261130100010374",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-01 10:57:56",
+    "wins": 29,
+    "losses": 30,
+    "total_pl": 2440,
+    "rows": [
+      {
+        "period": "20261130100010813",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261130100010814",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261130100010815",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261130100010816",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261130100010817",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261130100010818",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261130100010819",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261130100010820",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261130100010821",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-01 19:56:30",
+    "wins": 55,
+    "losses": 55,
+    "total_pl": 1820,
+    "rows": [
+      {
+        "period": "20261201100010435",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261201100010436",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261201100010437",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261201100010438",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261201100010439",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261201100010440",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261201100010441",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261201100010442",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261201100010443",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-03 14:29:35",
+    "wins": 294,
+    "losses": 292,
+    "total_pl": 16020,
+    "rows": [
+      {
+        "period": "20261202100010940",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261202100010941",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261202100010942",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261202100010943",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261202100010944",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261202100010945",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261202100010946",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261202100010947",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261202100010948",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-03 19:10:56",
+    "wins": 56,
+    "losses": 59,
+    "total_pl": 25390,
+    "rows": [
+      {
+        "period": "20261203100010660",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261203100010661",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261203100010662",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261203100010663",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261203100010664",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261203100010665",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "WIN"
+      },
+      {
+        "period": "20261203100010666",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261203100010667",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261203100010668",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-04 09:07:21",
+    "wins": 91,
+    "losses": 98,
+    "total_pl": 11510,
+    "rows": [
+      {
+        "period": "20261203100011015",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261203100011016",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261203100011017",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261203100011018",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261203100011019",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261203100011020",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261203100011021",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261203100011022",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261203100011023",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-04 14:42:08",
+    "wins": 22,
+    "losses": 12,
+    "total_pl": 350,
+    "rows": [
+      {
+        "period": "20261204100010243",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261204100010244",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261204100010245",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261204100010246",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261204100010247",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261204100010248",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261204100010249",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261204100010250",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261204100010251",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-04 17:58:30",
+    "wins": 31,
+    "losses": 15,
+    "total_pl": 450,
+    "rows": [
+      {
+        "period": "20261204100010591",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261204100010592",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261204100010593",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261204100010594",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261204100010595",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261204100010597",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261204100010598",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261204100010599",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261204100010600",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-04 20:24:53",
+    "wins": 2,
+    "losses": 4,
+    "total_pl": 50,
+    "rows": [
+      {
+        "period": "20261204100010749",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261204100010750",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261204100010751",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261204100010752",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261204100010753",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261204100010754",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261204100010755",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WAIT"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-06 07:14:09",
+    "wins": 1,
+    "losses": 1,
+    "total_pl": 0,
+    "rows": [
+      {
+        "period": "20261204100010895",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261204100010896",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261204100010897",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WAIT"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-05 11:44:35",
+    "wins": 13,
+    "losses": 12,
+    "total_pl": 270,
+    "rows": [
+      {
+        "period": "20261205100010121",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261205100010122",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261205100010123",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261205100010124",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261205100010125",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261205100010126",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261205100010127",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261205100010128",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261205100010129",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-05 12:35:15",
+    "wins": 21,
+    "losses": 21,
+    "total_pl": 780,
+    "rows": [
+      {
+        "period": "20261205100010409",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261205100010410",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261205100010411",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261205100010412",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261205100010413",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261205100010414",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261205100010415",
+        "prediction": "BIG",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261205100010416",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261205100010417",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-05 15:29:36",
+    "wins": 1,
+    "losses": 0,
+    "total_pl": 10,
+    "rows": [
+      {
+        "period": "20261205100010426",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-06 10:26:23",
+    "wins": 28,
+    "losses": 28,
+    "total_pl": 2950,
+    "rows": [
+      {
+        "period": "20261205100010649",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261205100010650",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261205100010651",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261205100010652",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261205100010653",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261205100010654",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261205100010655",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261205100010656",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261205100010657",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-06 14:03:05",
+    "wins": 9,
+    "losses": 8,
+    "total_pl": 660,
+    "rows": [
+      {
+        "period": "20261206100010306",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261206100010307",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261206100010308",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261206100010309",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261206100010310",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261206100010311",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261206100010312",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261206100010313",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261206100010314",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-06 21:38:29",
+    "wins": 8,
+    "losses": 11,
+    "total_pl": 1040,
+    "rows": [
+      {
+        "period": "20261206100010525",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261206100010526",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261206100010527",
+        "prediction": "BIG",
+        "bet": 810,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261206100010528",
+        "prediction": "SMALL",
+        "bet": 1500,
+        "status": "WIN"
+      },
+      {
+        "period": "20261206100010529",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261206100010530",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261206100010531",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261206100010532",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261206100010533",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-07 11:00:42",
+    "wins": 26,
+    "losses": 31,
+    "total_pl": 1310,
+    "rows": [
+      {
+        "period": "20261206100011018",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261206100011019",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261206100011020",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261206100011021",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261206100011022",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261206100011023",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261206100011024",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261206100011025",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261206100011026",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-07 15:25:02",
+    "wins": 32,
+    "losses": 26,
+    "total_pl": 1620,
+    "rows": [
+      {
+        "period": "20261207100010381",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261207100010382",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261207100010383",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261207100010384",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261207100010385",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261207100010386",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261207100010387",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261207100010388",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261207100010389",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-07 18:16:09",
+    "wins": 30,
+    "losses": 30,
+    "total_pl": 1460,
+    "rows": [
+      {
+        "period": "20261207100010654",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261207100010657",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261207100010667",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261207100010668",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261207100010669",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261207100010670",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261207100010671",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261207100010672",
+        "prediction": "SMALL",
+        "bet": 810,
+        "status": "WIN"
+      },
+      {
+        "period": "20261207100010673",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-08 11:38:40",
+    "wins": 30,
+    "losses": 33,
+    "total_pl": 8960,
+    "rows": [
+      {
+        "period": "20261207100010821",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261207100010822",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261207100010823",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261207100010824",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261207100010825",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261207100010826",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261207100010827",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261207100010828",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261207100010830",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-08 17:11:49",
+    "wins": 21,
+    "losses": 26,
+    "total_pl": 9190,
+    "rows": [
+      {
+        "period": "20261208100010407",
+        "prediction": "SMALL",
+        "bet": 4500,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261208100010408",
+        "prediction": "BIG",
+        "bet": 15000,
+        "status": "WIN"
+      },
+      {
+        "period": "20261208100010409",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261208100010410",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261208100010411",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261208100010412",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261208100010413",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261208100010414",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261208100010415",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-09 10:25:54",
+    "wins": 58,
+    "losses": 48,
+    "total_pl": 1950,
+    "rows": [
+      {
+        "period": "20261208100010800",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261208100010801",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261208100010802",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261208100010803",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261208100010804",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261208100010805",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261208100010806",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261208100010807",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261208100010808",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-09 17:35:53",
+    "wins": 8,
+    "losses": 6,
+    "total_pl": 140,
+    "rows": [
+      {
+        "period": "20261209100010301",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261209100010302",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261209100010303",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261209100010304",
+        "prediction": "SMALL",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261209100010306",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261209100010312",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261209100010315",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261209100010317",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261209100010319",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-09 21:52:26",
+    "wins": 18,
+    "losses": 19,
+    "total_pl": 380,
+    "rows": [
+      {
+        "period": "20261209100010754",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261209100010755",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261209100010757",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261209100010758",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261209100010759",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261209100010760",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261209100010761",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      },
+      {
+        "period": "20261209100010762",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261209100010763",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-10 09:23:25",
+    "wins": 24,
+    "losses": 8,
+    "total_pl": 800,
+    "rows": [
+      {
+        "period": "20261209100011006",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261209100011007",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261209100011008",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261209100011009",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261209100011010",
+        "prediction": "BIG",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261209100011011",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261209100011012",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261209100011013",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261209100011014",
+        "prediction": "BIG",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-10 17:41:01",
+    "wins": 118,
+    "losses": 125,
+    "total_pl": 17610,
+    "rows": [
+      {
+        "period": "20261210100010476",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261210100010477",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261210100010478",
+        "prediction": "SMALL",
+        "bet": 150,
+        "status": "WIN"
+      },
+      {
+        "period": "20261210100010479",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261210100010480",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261210100010481",
+        "prediction": "BIG",
+        "bet": 80,
+        "status": "WIN"
+      },
+      {
+        "period": "20261210100010482",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "WIN"
+      },
+      {
+        "period": "20261210100010483",
+        "prediction": "SMALL",
+        "bet": 10,
+        "status": "LOSS"
+      },
+      {
+        "period": "20261210100010484",
+        "prediction": "SMALL",
+        "bet": 30,
+        "status": "WIN"
+      }
+    ]
+  }
+]

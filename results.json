@@ -1,0 +1,67 @@
+{
+  "wins": 91,
+  "losses": 78,
+  "pending": {},
+  "last_posted": "20261210100010900",
+  "current_bet": 10,
+  "current_level": 1,
+  "total_pl": 5420,
+  "rows": [
+    {
+      "period": "20261210100010892",
+      "prediction": "SMALL",
+      "bet": 810,
+      "status": "WIN"
+    },
+    {
+      "period": "20261210100010893",
+      "prediction": "SMALL",
+      "bet": 10,
+      "status": "WIN"
+    },
+    {
+      "period": "20261210100010894",
+      "prediction": "SMALL",
+      "bet": 10,
+      "status": "LOSS"
+    },
+    {
+      "period": "20261210100010895",
+      "prediction": "BIG",
+      "bet": 30,
+      "status": "LOSS"
+    },
+    {
+      "period": "20261210100010896",
+      "prediction": "SMALL",
+      "bet": 80,
+      "status": "LOSS"
+    },
+    {
+      "period": "20261210100010897",
+      "prediction": "SMALL",
+      "bet": 150,
+      "status": "LOSS"
+    },
+    {
+      "period": "20261210100010898",
+      "prediction": "SMALL",
+      "bet": 810,
+      "status": "LOSS"
+    },
+    {
+      "period": "20261210100010899",
+      "prediction": "BIG",
+      "bet": 1500,
+      "status": "LOSS"
+    },
+    {
+      "period": "20261210100010900",
+      "prediction": "SMALL",
+      "bet": 4500,
+      "status": "WIN"
+    }
+  ],
+  "stop_after_win": false,
+  "stopped_after_win": true
+}
